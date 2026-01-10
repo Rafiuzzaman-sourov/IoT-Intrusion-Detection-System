@@ -109,6 +109,8 @@ Contributions are welcome! If you have suggestions for improving the detection m
 
 Author: `Md Rafiuzzaman Sourov`
 
+Contact: `rafiuzzamansourov@gmail.com`
+
 
 
 
